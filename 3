@@ -1,0 +1,57 @@
+using System;
+namespace MyLibrary
+{
+    public class MyMath
+    {
+        public void PrintMessage(string message)
+        {
+            Console.WriteLine(message);
+        }
+        public void ClearConsole()
+        {
+            Console.Clear();
+        }
+        public int Add(int a, int b)
+        {
+            return a + b;
+        }
+        public double Multiply(double a, double b)
+        {
+            return a * b;
+        }
+        public string GetGreeting(string name)
+        {
+            return $"Привет, {name}!";
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+using System;
+using MyLibrary; 
+namespace MyConsoleApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            MyMath myMath = new MyMath();
+            myMath.PrintMessage("Добро пожаловать в консольное приложение!");
+            myMath.ClearConsole();
+            int sum = myMath.Add(5, 10);
+            double product = myMath.Multiply(3.5, 2);
+            string greeting = myMath.GetGreeting("Дарья");
+            Console.WriteLine($"Сумма: {sum}");
+            Console.WriteLine($"Произведение: {product}");
+            Console.WriteLine(greeting);
+        }
+    }
+}
